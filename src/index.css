@@ -1,0 +1,184 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f4f4;
+}
+.home {
+  padding: 40px;
+}
+
+.home h1 {
+  color: #0a50e7;
+}
+
+.posts-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.blog-card {
+  display: block;
+  text-decoration: none;
+  color: black;
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.blog-card:hover {
+  transform: translateY(-5px);
+}
+
+.blog-card h2 {
+  margin-bottom: 10px;
+  color: #ff7d03;
+}
+
+.blog-card p {
+  color: #616060;
+  line-height: 1.5;
+}
+
+.read-more {
+  color: #2563eb;
+  font-weight: bold;
+}
+
+.home h1 {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.blog-card .tags span {
+  background: #2563eb;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 15px;
+  margin-right: 8px;
+  font-size: 12px;
+}
+
+.blog-card h2 {
+  margin-bottom: 15px;
+}
+
+.blog-card p {
+  color: #555;
+  line-height: 1.6;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2563eb;
+  padding: 20px 40px;
+}
+
+.navbar h2 {
+  color: white;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-links a:hover {
+  color: #ffe066;
+}
+
+.details-page {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.details-page button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.tags {
+  margin: 20px 0;
+}
+
+.tags span {
+  display: inline-block;
+  background: #2563eb;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  margin-right: 10px;
+  margin-bottom: 10px;
+}
+
+.comment {
+  background: white;
+  margin: 15px 0;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+.page {
+  padding: 40px;
+}
+
+.blog-form {
+  max-width: 700px;
+  margin: auto;
+
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.blog-form input,
+.blog-form textarea {
+  padding: 15px;
+
+  border: 1px solid #ccc;
+
+  border-radius: 10px;
+
+  font-size: 16px;
+}
+
+.blog-form button {
+  background: #2563eb;
+
+  color: white;
+
+  border: none;
+
+  padding: 15px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  font-size: 16px;
+}
+
+.blog-form button:hover {
+  background: #1d4ed8;
+}
