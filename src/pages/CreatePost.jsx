@@ -1,27 +1,21 @@
+import React from "react";
 import { useNavigate } from "react-router-dom";
 import BlogForm from "../components/BlogForm";
-import { createPost } from "../services/blogService";
 
-function CreatePost() {
+function CreatePost({ setPosts }) {
   const navigate = useNavigate();
 
-  async function handleCreate(post) {
-    try {
-      await createPost(post);
-
-      alert("Post created successfully!");
-
-      navigate("/");
-    } catch (error) {
-      alert(error.message);
-    }
-  }
+  const handleCreate = (newPost) => {
+    setPosts((prevPosts) => [newPost, ...prevPosts]);
+    navigate("/");
+  };
 
   return (
-    <div className="page">
-      <h1>Create New Blog</h1>
-
-      <BlogForm onSubmit={handleCreate} />
+    <div className="max-w-2xl mx-auto px-4 py-8">
+      <h1 className="text-3xl font-extrabold text-gray-900 mb-6">
+        Create New Article
+      </h1>
+      <BlogForm onSubmit={handleCreate} onCancel={() => navigate("/")} />
     </div>
   );
 }
